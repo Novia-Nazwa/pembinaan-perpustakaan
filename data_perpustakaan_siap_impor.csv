@@ -1,0 +1,258 @@
+nama,jenis,status_lembaga,kecamatan,kelurahan,jumlah_ruangan,status_gedung,akreditasi_sekolah,akreditasi_perpustakaan,kepala_perpustakaan,kunjungan,lat,lng,cluster
+Badan Kepegawaian Pengembangan Sumber Daya Manusia,Khusus,Pojok Baca,Samarinda Kota,Bugis,0,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,0,-0.501633,117.088425,Perlu Perhatian
+"Badan Perencanaan Pembangunan, Riset dan Inovasi Daerah Kota Samarinda",Khusus,Pojok Baca,Samarinda Kota,Bugis,0,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,0,-0.493811,117.1440518,Perlu Perhatian
+BPK Perwakilan Provinsi Kalimantan Timur,Umum,Pojok Baca,Samarinda Ulu,Gunung Kelua,5,Bangunan Milik Negara,A,A,Belum diketahui,5,-0.4642836,117.1492777,Baik
+Dinas Komunikasi dan Informatika Kota Samarinda,Khusus,Pojok Baca,Samarinda Kota,Bugis,0,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,0,-0.492392145,117.1458869,Perlu Perhatian
+Dinas Pemberdayaan dan Perlindungan Anak,Khusus,Pojok Baca,Samarinda Kota,Bugis,13,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,"Hj. Ainun Jariah, S.P., M.Pd.",1,-0.493885,117.145795,Perlu Perhatian
+Dinas Perikanan Kota Samarinda,Khusus,Pojok Baca,Samarinda Kota,Bugis,1,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,2,-0.4933,117.1456,Perlu Perhatian
+Kecamatan Sungai Kunjang,Umum,Pojok Baca,Sungai Kunjang,Karang Asam Ulu,12,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,5,-0.514672281,117.0923059,Perlu Perhatian
+Kelurahan Air Hitam,Umum,Pojok Baca,Samarinda Ulu,Air Hitam,0,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,"Saikhudin,S.Pi",1,-0.45985,117.139735,Perlu Perhatian
+Kelurahan Makroman,Umum,Pojok Baca,Sambutan,Makroman,2,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Hariyati,2,-0.539243121,117.2268382,Perlu Perhatian
+Kelurahan Pelita,Umum,Pojok Baca,Samarinda Ilir,Pelita,1,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,"H. Akbar Matarang, S.T.",0,-0.44584,117.165659,Perlu Perhatian
+Kelurahan Sambutan,Umum,Pojok Baca,Sambutan,Sambutan,1,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,"Nurul Huda, S.Sos.I",2,-0.515591909,117.1911852,Perlu Perhatian
+Kelurahan Sungai Dama,Umum,Pojok Baca,Samarinda Ilir,Sungai Dama,6,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Belum diketahui,0,-0.508113728,117.1584762,Perlu Perhatian
+Kelurahan Sungai Keledang,Umum,Pojok Baca,Samarinda Seberang,Sungai Keledang,0,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,Saripuddin,1,-0.518188957,117.126708,Perlu Perhatian
+Kelurahan Tenun,Umum,Pojok Baca,Samarinda Seberang,Tenun,32.2,Bangunan Milik Negara,Belum Terakreditasi,Belum Terakreditasi,"Pahlevi, S.E",5,-0.5124632,117.149317,Perlu Perhatian
+MI Ar-Raudhah Samarinda,MI,Swasta,Samarinda Ulu,Teluk Lerong Ilir,18,Bangunan Milik Pribadi,A,A,Meysa Merdiyanti,25,-0.498265845,117.1321816,Baik
+Perpustakaan Habait,SD,Swasta,Samarinda Seberang,Baqa,2,Bangunan Milik Pribadi,Belum Terakreditasi,Belum Terakreditasi,Enggo Trisatya,10,-0.512201,117.143843,Perlu Perhatian
+SD Al Firdaus Islamic School Samarinda,SD,Swasta,Samarinda Ulu,Gunung Kelua,21,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Sinta Berliana Heru, S.Pd.",20,-0.460756,117.141389,Kurang
+SD Daarul Hijrah Al-Amin Samarinda,SD,Swasta,Loa Janan Ilir,Rapak Dalam,17,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Nurul Huda Bilhikmah, B.Sc",12,-0.520750305,117.1416122,Kurang
+SD Fastabiqul Khairat,SD,Swasta,Samarinda Ulu,Gunung Kelua,32.2,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Salma Nadia, S. IP.",40,-0.455004444,117.1413194,Kurang
+SD Integral Hijratul Muttaqin,SD,Swasta,Palaran,Rawa Makmur,10,Bangunan Milik Pribadi,B,,Belum diketahui,0,-0.560657,117.1713558,Perlu Perhatian
+SD Islam Al Fatih Samarinda,SD,Swasta,Sungai Kunjang,Karang Asam Ulu,11,Bangunan Milik Pribadi,B,B,Indah Hariyani,10,-0.508074,117.099607,Baik
+SD Islam Al Jawahir,SD,Swasta,Samarinda Ilir,Pelita,15,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Jubaidah, S. Pd",0,-0.49181,117.158447,Perlu Perhatian
+SD Islam Al-Quds,SD,Swasta,Samarinda Ulu,Air Hitam,14,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Fiqri Aly, M.Pd.",10,-0.468642971,117.1329357,Kurang
+SD Islam Muslimat NU Darul Falah 2,SD,Swasta,Samarinda Utara,Sempaja Selatan,10,Bangunan Milik Pribadi,B,,Belum diketahui,0,-0.436874966,117.14983,Perlu Perhatian
+SD Islam Terpadu Al Hidayah,SD,Swasta,Loa Janan Ilir,Rapak Dalam,5,Bangunan Milik Pribadi,Belum Terakreditasi,Belum Terakreditasi,Ratna,20,-0.535472198,117.1346281,Perlu Perhatian
+SD Islam terpadu Al-Kahfi Samarinda,SD,Swasta,Sungai Pinang,Mugirejo,13,Bangunan Milik Pribadi,B,B,"Ayu Indah Sawitri, S.Pd.",50,-0.47419793,117.2028799,Baik
+SD Islam Terpadu Ar Risalah Samarinda,SD,Swasta,Samarinda Ulu,Air Putih,11,Bangunan Milik Pribadi,B,Belum Terakreditasi,Belum diketahui,0,-0.475448611,117.1217092,Perlu Perhatian
+SD Islam Terpadu Cordova Samarinda,SD,Swasta,Samarinda Ulu,Air Hitam,24,Bangunan Milik Bersama,A,C,"Meutia Annisya Bahtiar, S.Pd., M.Pd",7,-0.46812,117.12996,Baik
+SD Islam Terpadu Umar Bin Khattab,SD,Swasta,Samarinda Ulu,Sidodadi,10,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Eka Destiana, S.Pd",5,-0.480778,117.13884,Kurang
+SD Islamic Center Samarinda,SD,Swasta,Sungai Kunjang,Teluk Lerong Ulu,25,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Puspa Pasa Fitria, S.E.",25,-0.5006712,117.1199831,Kurang
+SD IT Az-Zukhruf,SD,Swasta,Sungai Pinang,Gunung Lingai,6,Bangunan Milik Pribadi,B,Belum Terakreditasi,Belum diketahui,0,-0.452184382,117.1719493,Perlu Perhatian
+SD Katolik 1 W.R. Soepratman,SD,Swasta,Samarinda Ulu,Jawa,12,Bangunan Milik Pribadi,B,B,Abrini,35,-0.495679339,117.1361812,Baik
+SD Katolik 2 WR. Soepratman Samarinda,SD,Swasta,Sungai Pinang,Temindung Permai,12,Bangunan Milik Pribadi,A,Belum Terakreditasi,Rosdiana Barrang,30,-0.490284258,117.1477172,Kurang
+SD Katolik Santo Fransiskus Assisi,SD,Swasta,Sungai Pinang,Temindung Permai,24,Bangunan Milik Pribadi,A,Belum Terakreditasi,Yulian Elfrida Sitorus,25,-0.4760014,117.1545767,Kurang
+SD Mahkota Kelir,SD,Swasta,Sungai Pinang,Mugirejo,6,Bangunan Milik Pribadi,A,,Belum diketahui,0,-0.481462476,117.1789209,Perlu Perhatian
+SD Multi Talenta,SD,Swasta,Samarinda Utara,Sempaja Barat,14,Bangunan Milik Pribadi,C,Belum Terakreditasi,Belum diketahui,20,-0.448243,117.14632,Kurang
+SD Nasional Tiga Bahasa,SD,Swasta,Sambutan,Sambutan,11,Bangunan Milik Pribadi,A,Belum Terakreditasi,Pransiska Pramita,20,-0.507254,117.1333753,Kurang
+SD Normal Islam,SD,Swasta,Samarinda Kota,Sungai Pinang Luar,22,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Nur Azlia Lestari, S.Pd",28,-0.4943717,117.155055,Kurang
+SDN 001 Palaran,SD,Negeri,Palaran,Rawa Makmur,12,Bangunan Milik Negara,A,Belum Terakreditasi,"Supriyono Patriansyah, S.Pd",35,-0.567876,117.178889,Sedang
+SDN 001 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Sidodamai,13,Bangunan Milik Negara,A,Belum Terakreditasi,"Erni Susiana Sutaman, S.Pi",20,-0.498980273,117.1608391,Sedang
+SDN 001 Samarinda Kota,SD,Negeri,Samarinda Kota,Bugis,17,Bangunan Milik Negara,B,Belum Terakreditasi,"Nia Setyaningrum, S.Pd.",1,-0.5000083,117.14153,Perlu Perhatian
+SDN 001 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Jawa,19,Bangunan Milik Negara,A,Belum Terakreditasi,Nur Azizah,2,-0.496145864,117.1399698,Sedang
+SDN 001 Samarinda Utara,SD,Negeri,Samarinda Utara,Lempake,13,Bangunan Milik Negara,B,Belum Terakreditasi,Noviannor,10,-0.4320981,117.1802063,Sedang
+SDN 001 Sambutan,SD,Negeri,Sambutan,Sungai Kapih,11,Bangunan Milik Negara,A,Belum Terakreditasi,Belum diketahui,10,-0.5292,117.1686,Sedang
+SDN 001 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Teluk Lerong Ulu,19,Bangunan Milik Negara,A,Belum Terakreditasi,Norhayani,75,-0.49834951,117.2298,Sedang
+SDN 002 Palaran,SD,Negeri,Palaran,Bukuan,16,Bangunan Milik Negara,A,Belum Terakreditasi,"Insiatu Alfi Nafia,S.Ag",75,-0.5747318,117.1967857,Sedang
+SDN 002 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Sidomulyo,17,Bangunan Milik Negara,A,Belum Terakreditasi,Belum diketahui,20,-0.492004,117.162254,Sedang
+SDN 002 Samarinda Kota,SD,Negeri,Samarinda Kota,Bugis,21,Bangunan Milik Negara,A,Belum Terakreditasi,Yuliyana,25,-0.5938617,117.144775,Sedang
+SDN 002 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Jawa,11,Bangunan Milik Negara,B,Belum Terakreditasi,"Astuti Kastubi, S.Pd.,M.Pd",10,-0.497445,117.138511,Sedang
+SDN 002 Samarinda Utara,SD,Negeri,Samarinda Utara,Lempake,9,Bangunan Milik Negara,B,B,Suci Aidawati,23,-0.441602,117.195291,Baik
+SDN 002 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bahu,12,Bangunan Milik Negara,B,Belum Terakreditasi,Karina Rahmadini,0,-0.495818,117.088864,Perlu Perhatian
+SDN 002 Sungai Pinang Samarinda,SD,Negeri,Sungai Pinang,Sungai Pinang Dalam,12,Bangunan Milik Negara,A,A,Belum diketahui,30,-0.484,117.1647,Baik
+SDN 003 Palaran,SD,Negeri,Palaran,Rawa Makmur,9,Bangunan Milik Negara,A,Belum Terakreditasi,Githa Aulia Rimasouzan,10,-0.56691,117.179216,Sedang
+SDN 003 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja TImur,15,Bangunan Milik Negara,A,Belum Terakreditasi,Mia Auliani,15,-0.43988,117.154892,Sedang
+SDN 003 Sambutan,SD,Negeri,Sambutan,Pulau Atas,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Maria Ulfa, S.Pd",6,-0.5504,117.1907,Perlu Perhatian
+SDN 003 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Asam Ilir,13,Bangunan Milik Negara,A,Belum Terakreditasi,Rusdiana,0,-0.5138105,117.1145374,Perlu Perhatian
+SDN 003 Sungai Pinang,SD,Negeri,Sungai Pinang,Sungai Pinang Dalam,8,Bangunan Milik Negara,A,A,"Plaviana Widyasturi Ketha, S.Ag",25,-0.4841,117.1647,Baik
+SDN 004 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Harapan Baru,6,Bangunan Milik Negara,B,,Harmadi,15,-0.559999,117.105878,Sedang
+SDN 004 Palaran,SD,Negeri,Palaran,Bukuan,22,Bangunan Milik Negara,A,Belum Terakreditasi,Eka Avri Minarti,10,-0.577881,117.202583,Sedang
+SDN 004 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Selili,9,Bangunan Milik Negara,A,Belum Terakreditasi,"Hj. Risliana, M.Pd",20,-0.5091171,117.1592187,Sedang
+SDN 004 Samarinda Kota,SD,Negeri,Samarinda Kota,Pasar Pagi,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Wahyuni Putri, S.Pd",2,-0.4987133,117.14587,Perlu Perhatian
+SDN 004 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Air Putih,10,Bangunan Milik Negara,B,Belum Terakreditasi,"Yuliati,S.Pd",20,-0.481015,117.126177,Sedang
+SDN 004 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja Utara,11,Bangunan Milik Bersama,A,Belum Terakreditasi,Ida Fitria,15,-0.41111,117.163838,Kurang
+SDN 004 Sambutan,SD,Negeri,Sambutan,Sambutan,11,Bangunan Milik Negara,A,Belum Terakreditasi,"Betaria,S.P.d",15,-0.505838,117.185,Sedang
+SDN 004 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Anyar,11,Bangunan Milik Negara,A,Belum Terakreditasi,Desy Ramadhani,10,-0.497527122,117.1220744,Sedang
+SDN 004 Sungai Pinang,SD,Negeri,Sungai Pinang,Sungai Pinang Dalam,12,Bangunan Milik Negara,B,B,Belum diketahui,15,-0.4825897,117.1704418,Baik
+SDN 005 Palaran,SD,Negeri,Palaran,Rawa Makmur,14,Bangunan Milik Negara,A,Belum Terakreditasi,"Afriani, S.Pd.",29,-0.576076,117.179224,Sedang
+SDN 005 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Sidomulyo,16,Bangunan Milik Negara,A,C,"Ananda Putri, S.M.",54,-0.493410362,117.1622475,Sedang
+SDN 005 Samarinda Kota,SD,Negeri,Sungai Pinang,Gunung Lingai,9,Bangunan Milik Negara,B,A,Novia Septiani,75,-0.461626865,117.1748023,Baik
+SDN 005 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Baqa,13,Bangunan Milik Negara,A,Belum Terakreditasi,Belum diketahui,30,-0.510441118,117.1429828,Sedang
+SDN 005 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Sidodadi,10,Bangunan Milik Negara,A,Belum Terakreditasi,Faujan,50,-0.478506,117.146575,Sedang
+SDN 005 Samarinda Utara,SD,Negeri,Samarinda Utara,Tanah Merah,21,Bangunan Milik Negara,B,Belum Terakreditasi,Zul Marhansyah Valent Ansharie,10,-0.469506,117.1948959,Sedang
+SDN 005 Sambutan,SD,Negeri,Sambutan,Sungai Kapih,13,Bangunan Milik Negara,B,Belum Terakreditasi,"Kamaruddin, S. Pd",8,-0.530486,117.162339,Sedang
+SDN 005 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Buah,12,Bangunan Milik Negara,B,Belum Terakreditasi,Cut Nur Salsabila,10,-0.557217578,117.079804,Sedang
+SDN 006 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Harapan Baru,8,Bangunan Milik Negara,B,Belum Terakreditasi,Irwan Winanda,10,-0.542987644,117.1068137,Sedang
+SDN 006 Palaran,SD,Negeri,Palaran,Rawa Makmur,11,Bangunan Milik Negara,B,Belum Terakreditasi,Ika Satya Rukmana,0,-0.590229,117.167183,Perlu Perhatian
+SDN 006 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Selili,12,Bangunan Milik Negara,B,Belum Terakreditasi,"Nur Rahmawati, S.Pd",0,-0.519622,117.15835,Perlu Perhatian
+SDN 006 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Dadi Mulya,11,Bangunan Milik Negara,B,Belum Terakreditasi,"Atira, S.Pd",10,-0.489106638,117.1495831,Sedang
+SDN 006 Samarinda Utara,SD,Negeri,Samarinda Utara,Tanah Merah,9,Bangunan Milik Negara,B,Belum Terakreditasi,"Saniah, S.Pd.",3,-0.437459489,117.2159485,Perlu Perhatian
+SDN 006 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Asam Ulu,26,Bangunan Milik Negara,A,Belum Terakreditasi,"Ika Yusniasari, S.Pd.",10,-0.526694389,117.1112041,Sedang
+SDN 006 Sungai Pinang Samarinda,SD,Negeri,Sungai Pinang,Sungai Pinang Dalam,6,Bangunan Milik Negara,C,Belum Terakreditasi,Gusti Aprilya Putri S.Pd.,30,-0.487054764,117.1669971,Perlu Perhatian
+SDN 007 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Simpang Tiga,10,Bangunan Milik Negara,A,C,Ema Tanjung,10,-0.57629461,117.0866952,Baik
+SDN 007 Samarinda,SD,Negeri,Samarinda Ulu,Dadi Mulya,28,Bangunan Milik Negara,B,B,"Siti Umi Ajizah, S.Pd",24,-0.488572,117.15,Baik
+SDN 007 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Sidodamai,12,Bangunan Milik Negara,A,B,"Yuli Sudarwati, S.Pd",7,-0.5029795,117.1654568,Baik
+SDN 007 Samarinda Kota,SD,Negeri,Samarinda Kota,Sungai Pinang Luar,11,Bangunan Milik Negara,B,Belum Terakreditasi,Henita Oktavia,30,-0.4987369,117.1562971,Sedang
+SDN 007 Sambutan,SD,Negeri,Sambutan,Sambutan,6,Bangunan Milik Negara,B,B,Hesty Mega Putri,0,-0.517390737,117.1989692,Baik
+SDN 007 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Teluk Lerong Ulu,14,Bangunan Milik Negara,B,B,Belum diketahui,20,-0.5136868,117.1049811,Baik
+SDN 007 Sungai Pinang,SD,Negeri,Sungai Pinang,Temindung Permai,21,Bangunan Milik Negara,A,Belum Terakreditasi,Mila Kurniati,30,-0.474358,117.162443,Sedang
+SDN 008 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Sengkotek,9,Bangunan Milik Negara,B,Belum Terakreditasi,Sandriati,20,-0.5548327,117.087339,Sedang
+SDN 008 Palaran,SD,Negeri,Palaran,Simpang Pasir,14,Bangunan Milik Negara,B,Belum Terakreditasi,"Dewi Lestari, S.Pd",75,-0.5743771,117.1416542,Sedang
+SDN 008 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Sidomulyo,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Ramla, S.Pd",28,-0.49777128,117.1630156,Sedang
+SDN 008 Samarinda Kota,SD,Negeri,Samarinda Kota,Pasar Pagi,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,"Rustam, SHI, S.Pd",75,-0.5016423,117.1412009,Sedang
+SDN 008 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Baqa,14,Bangunan Milik Negara,A,Belum Terakreditasi,"Endah Kristiningrum, A.Md",10,-0.508690032,117.1399184,Sedang
+SDN 008 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Gunung Kelua,15,Bangunan Milik Negara,A,Belum Terakreditasi,Rozzaaq Ba'da Ganimata,5,-0.471571,117.145243,Sedang
+SDN 008 Sambutan,SD,Negeri,Sambutan,Sungai Kapih,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Citra Junia Nur, S.S",5,-0.536793366,117.1747416,Perlu Perhatian
+SDN 008 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Anyar,22,Bangunan Milik Negara,B,Belum Terakreditasi,Masyitah,12,-0.505553991,117.1154829,Sedang
+SDN 008 Sungai Pinang,SD,Negeri,Sungai Pinang,Mugirejo,13,Bangunan Milik Negara,B,Belum Terakreditasi,Idwan Haryanto,7,-0.466603,117.190695,Sedang
+SDN 009 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Simpang Tiga,9,Bangunan Milik Negara,A,Belum Terakreditasi,Budi lestari,10,-0.5734829,117.0942019,Sedang
+SDN 009 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Mangkupalas,21,Bangunan Milik Negara,B,Belum Terakreditasi,Andi Sri Wulan Fitriani,20,-0.5276126,117.1492741,Sedang
+SDN 009 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Dadi Mulya,25,Bangunan Milik Negara,A,Belum Terakreditasi,Yulia Astri,10,-0.487114,117.140957,Sedang
+SDN 009 Samarinda Utara,SD,Negeri,Samarinda Utara,Tanah Merah,14,Bangunan Milik Negara,B,Belum Terakreditasi,Belum diketahui,0,-0.436486786,117.2262661,Perlu Perhatian
+SDN 009 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Asam Ilir,25,Bangunan Milik Negara,A,Belum Terakreditasi,Belum diketahui,5,-0.511731,117.117068,Sedang
+SDN 009 Sungai Pinang,SD,Negeri,Sungai Pinang,Sungai Pinang Dalam,6,Bangunan Milik Negara,A,Belum Terakreditasi,Desti Fitranti Yovita Suwanto,15,-0.478625,117.169487,Sedang
+SDN 010 Loa Janan Ilir,SD,Negeri,Loa Janan Ilir,Simpang Tiga,14,Bangunan Milik Negara,B,Belum Terakreditasi,Yogi Aji Pratama,5,-0.568458,117.089047,Sedang
+SDN 010 Palaran,SD,Negeri,Palaran,Rawa Makmur,12,Bangunan Milik Negara,B,,Maya Egi Arista,20,-0.557097,117.167685,Sedang
+SDN 010 Samarinda Kota,SD,Negeri,Samarinda Kota,Pelabuhan,15,Bangunan Milik Negara,A,Belum Terakreditasi,Asri amanina S.sos,30,-0.500793,117.152642,Sedang
+SDN 010 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Mangkupalas,24,Bangunan Milik Negara,B,B,Fitrah Nurfath Shulhul Hudaibiyah,0,-0.520934,117.148216,Baik
+SDN 010 Sambutan,SD,Negeri,Sambutan,Makroman,9,Bangunan Milik Negara,C,C,"Feby Qomara Desta Yasintha, S.Pd",20,-0.5386533,117.2277783,Sedang
+SDN 010 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bahu,13,Bangunan Milik Negara,B,Belum Terakreditasi,"Siti Nafiatul Jannah,S.Pd",0,-0.489917,117.100977,Perlu Perhatian
+SDN 011 Palaran,SD,Negeri,Palaran,Rawa Makmur,6,Bangunan Milik Negara,B,Belum Terakreditasi,Desti aulia Putri,20,-0.576508,117.192449,Sedang
+SDN 011 Samarinda Kota,SD,Negeri,Samarinda Kota,Sungai Pinang Luar,20,Bangunan Milik Negara,B,Belum Terakreditasi,Soleha,20,-0.493179,117.153328,Sedang
+SDN 011 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Mesjid,6,Bangunan Milik Negara,B,Belum Terakreditasi,Muhammad Fiqry Fadilah,15,-0.51784,117.149004,Sedang
+SDN 011 Samarinda Utara,SD,Negeri,Samarinda Utara,Lempake,11,Bangunan Milik Negara,A,,"Arum Wahana, S.Pd",0,-0.4574,117.1667,Perlu Perhatian
+SDN 012 Palaran,SD,Negeri,Palaran,Bukuan,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Susiloningsih, S.Pd.I",10,-0.594787,117.193595,Perlu Perhatian
+SDN 012 Samarinda Ilir,SD,Negeri,Samarinda Ilir,Pelita,16,Bangunan Milik Negara,B,Belum Terakreditasi,"Diana Dwi Kurnia, S.Pd",5,-0.485567803,117.158538,Sedang
+SDN 012 Samarinda Kota,SD,Negeri,Samarinda Kota,Pelabuhan,11,Bangunan Milik Negara,A,A,Suradi.A.Ma.Pd.S.sos,50,-0.498933,117.151704,Baik
+SDN 012 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Sungai Keledang,9,Bangunan Milik Negara,A,Belum Terakreditasi,"Sri Murtina, S.Pd",20,-0.5118187,117.1301938,Sedang
+SDN 012 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Gunung Kelua,26,Bangunan Milik Negara,A,Belum Terakreditasi,"Mariati Nurjumiti, S. Pd.",30,-0.461602475,117.140053,Sedang
+SDN 012 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja Selatan,11,Bangunan Milik Negara,A,Belum Terakreditasi,"Nadya Audrey, S.H.",20,-0.450996,117.157018,Sedang
+SDN 012 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bahu,8,Bangunan Milik Negara,B,B,Wanda Apriliani,32,-0.544519401,117.2201257,Baik
+SDN 012 Sungai Pinang,SD,Negeri,Sungai Pinang,Temindung Permai,12,Bangunan Milik Negara,B,Belum Terakreditasi,Yulliana,10,-0.469294,117.169652,Sedang
+SDN 013 Palaran,SD,Negeri,Palaran,Handil Bakti,18,Bangunan Milik Negara,A,,Devi Kurnianti S.Pd,0,-0.547675903,117.1580127,Sedang
+SDN 013 Samarinda Kota,SD,Negeri,Samarinda Kota,Sungai Pinang Luar,6,Bangunan Milik Negara,B,Belum Terakreditasi,Asfiannur,25,-0.495934,117.15707,Sedang
+SDN 013 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Mesjid,12,Bangunan Milik Negara,B,B,Reni Puspita Sari,10,-0.51886,117.148949,Baik
+SDN 013 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Bukit Pinang,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Agustinus Ebang Raya S, Pd",25,-0.464576619,117.1194319,Sedang
+SDN 013 Samarinda Utara,SD,Negeri,Samarinda Utara,Lempake,13,Bangunan Milik Negara,B,Belum Terakreditasi,Lia Kholifatul Ma'ruffah,0,-0.431441511,117.1948229,Perlu Perhatian
+SDN 013 Sambutan,SD,Negeri,Sambutan,Sindang Sari,10,Bangunan Milik Negara,B,Belum Terakreditasi,Belum diketahui,75,-0.5598452,117.2322011,Sedang
+SDN 013 Sungai Pinang,SD,Negeri,Sungai Pinang,Bandara,8,Bangunan Milik Negara,A,Belum Terakreditasi,Amelia Perdamayanti S.pd,10,-0.4846744,117.1542711,Sedang
+SDN 014 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Bukit Pinang,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Maya Olpah, S.Pd.",0,-0.447045027,117.1001803,Perlu Perhatian
+SDN 014 Sungai Pinang,SD,Negeri,Sungai Pinang,Mugirejo,8,Bangunan Milik Negara,B,Belum Terakreditasi,"Kristina Geze Roga, S.Pd.",0,-0.479890051,117.2069657,Perlu Perhatian
+SDN 015 Samarinda Utara,SD,Negeri,Samarinda Utara,Lempake,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Eliyana, S.Pd",5,-0.4071861,117.191432,Perlu Perhatian
+SDN 015 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Buah,14,Bangunan Milik Negara,B,Belum Terakreditasi,Siti Aminah,30,-0.5549618,117.0753849,Sedang
+SDN 015 Sungai Pinang,SD,Negeri,Sungai Pinang,Gunung Lingai,6,Bangunan Milik Negara,B,Belum Terakreditasi,Halidah,15,-0.4494762,117.1753554,Sedang
+SDN 016 Palaran,SD,Negeri,Palaran,Handil Bakti,6,Bangunan Milik Negara,B,Belum Terakreditasi,Agus Kinanti,5,-0.585859,117.182983,Perlu Perhatian
+SDN 016 Samarinda Seberang,SD,Negeri,Samarinda Seberang,Sungai Keledang,10,Bangunan Milik Negara,A,A,Fadhilah,10,-0.516352,117.124939,Baik
+SDN 016 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Air Putih,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Mita Csessar Sari Muhdar, S.E",10,-0.4800317,117.1247267,Perlu Perhatian
+SDN 016 Samarinda Utara,SD,Negeri,Samarinda Utara,Budaya Pampang,12,Bangunan Milik Negara,B,Belum Terakreditasi,Belum diketahui,15,-0.391244128,117.2259874,Sedang
+SDN 016 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Teluk Lerong Ulu,20,Bangunan Milik Negara,A,Belum Terakreditasi,Muhammad Nur,30,-0.51666,117.08333,Sedang
+SDN 017 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Teluk Lerong Ilir,4,Bangunan Milik Negara,B,Belum Terakreditasi,Muhammad Thirafi,12,-0.4961967,117.1300417,Perlu Perhatian
+SDN 017 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja Utara,6,Bangunan Milik Negara,C,Belum Terakreditasi,Jawan,8,-0.417896814,117.1344577,Perlu Perhatian
+SDN 017 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bahu,9,Bangunan Milik Negara,A,Belum Terakreditasi,"Edi Ramadani, A,Md",0,-0.4973814,117.1098127,Perlu Perhatian
+SDN 018 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Air Hitam,10,Bangunan Milik Negara,B,Belum Terakreditasi,Lucky Rizky Sofyan,0,-0.475009166,117.1349454,Perlu Perhatian
+SDN 018 Samarinda Utara,SD,Negeri,Samarinda Utara,Sungai Siring,6,Bangunan Milik Negara,B,Belum Terakreditasi,"Siswarno, S.Pd.",21,-0.390327,117.260556,Sedang
+SDN 019 Palaran,SD,Negeri,Palaran,Rawa Makmur,18,Bangunan Milik Negara,A,A,Candar wulan Nur Khadijah,75,-0.569575,117.172917,Baik
+SDN 019 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Teluk Lerong Ilir,14,Bangunan Milik Negara,B,Belum Terakreditasi,"Deni Haryani, S.Pd.SD",75,-0.4930791,117.1437942,Sedang
+SDN 019 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Teluk Lerong Ulu,9,Bangunan Milik Negara,B,Belum Terakreditasi,Muhammad Fauzan Ilma,15,-0.494106418,117.1599221,Sedang
+SDN 020 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Air Hitam,9,Bangunan Milik Negara,B,Belum Terakreditasi,Budi Darmono,10,-0.490284258,117.1241077,Sedang
+SDN 021 Samarinda Ulu,SD,Negeri,Samarinda Ulu,Sidodadi,12,Bangunan Milik Negara,B,Belum Terakreditasi,Indrayana. A.Md,50,-0.48395072,117.1444056,Sedang
+SDN 021 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja Utara,6,Bangunan Milik Negara,C,Belum Terakreditasi,Hermansyah,20,-0.403021162,117.1507917,Perlu Perhatian
+SDN 021 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Karang Anyar,18,Bangunan Milik Negara,A,Belum Terakreditasi,"Riska Mardhita, A.Md",5,-0.5047627,117.1170923,Sedang
+SDN 022 Samarinda Utara,SD,Negeri,Samarinda Utara,Sempaja Utara,10,Bangunan Milik Negara,B,B,Sarifuddin Noerdin,45,-0.343051142,117.1831953,Baik
+SDN 022 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bakung,17,Bangunan Milik Negara,B,Belum Terakreditasi,Normiati,50,-0.529196,117.09379,Sedang
+SDN 023 Palaran,SD,Negeri,Palaran,Bantuas,7,Bangunan Milik Negara,B,Belum Terakreditasi,"Nor Asnah,S.Pd",25,-0.6736706,117.1749689,Sedang
+SDN 026 Sungai Kunjang,SD,Negeri,Sungai Kunjang,Loa Bakung,14,Bangunan Milik Negara,A,Belum Terakreditasi,Juhrah,25,-0.535817,117.0832934,Sedang
+Sekolah Alam,SD,Swasta,Samarinda Ulu,Air Putih,20,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Heri Sufriady, S.Pd.",10,-0.482451829,117.1181552,Kurang
+Sekolah Cita Hati Samarinda,SD,Swasta,Samarinda Kota,Sungai Pinang Luar,5,Bangunan Milik Pribadi,A,,Belum diketahui,0,-0.497334358,117.1563758,Perlu Perhatian
+Sekolah Dasar Budi Bakti Samarinda,SD,Swasta,Samarinda Utara,Sempaja Selatan,12,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Anis Purniasari, S.PdB",6,-0.4517973,117.1618117,Kurang
+Sekolah Kreatif SD Muhammadiyah 3 Samarinda,SD,Swasta,Samarinda Seberang,Sungai Keledang,19,Bangunan Milik Pribadi,A,Belum Terakreditasi,Nurhayati,5,-0.509461,117.129979,Kurang
+Sekolah Kristen Immanuel,SMP,Swasta,Samarinda Ulu,Gunung Kelua,3,Bangunan Milik Bersama,B,B,Belum diketahui,8,-0.469566982,117.145975,Baik
+Sekolah Tinggi Manajemen Informatika dan Komputer Widya Cipta Dharma,Perguruan Tinggi,Swasta,Samarinda Ulu,Gunung Kelua,5,Bangunan Milik Pribadi,C,C,"Siti Salamiah R., S.S.I",75,-0.463605,117.149322,Perlu Perhatian
+SMA Al-Khairiyah,SMA,Swasta,Samarinda Kota,Pasar Pagi,5,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Tri Mulyaningsih, S.Pd",10,-0.4959815,117.1497294,Perlu Perhatian
+SMA Budi Luhur,SMA,Swasta,Sungai Pinang,Mugirejo,10,Bangunan Milik Pribadi,A,Belum Terakreditasi,Annisa Aulia Fadhilla,40,-0.46658762,117.1853594,Kurang
+SMA Fastabiqul Khairat,SMA,Swasta,Samarinda Ulu,Gunung Kelua,21,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Jeni Ananda Nur Islam, S.I.Kom.",12,-0.471651,117.150498,Kurang
+SMA Islam Samarinda,SMA,Swasta,Samarinda Kota,Sungai Pinang Luar,9,Bangunan Milik Pribadi,A,A,"Hatmah., A.Md",0,-0.4958635,117.154499,Baik
+SMA Istiqomah Muhammadiyah Samarinda,SMA,Swasta,Samarinda Utara,Sempaja TImur,3,Bangunan Milik Pribadi,A,Belum Terakreditasi,Baginda Abubakar,25,-0.462661,117.140126,Perlu Perhatian
+SMA Madina Citra Insani,SMA,Swasta,Sungai Pinang,Mugirejo,3,Bangunan Milik Pribadi,B,B,"Bella Dwi Adinda Basri, S. Pd.",6,-0.466366,117.19528,Baik
+SMA Negeri 10 Samarinda,SMA,Negeri,Samarinda Utara,Sempaja TImur,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,"Ibu Ummul Laili, S.Pd., M.Pd.",75,-0.45021,117.15692,Sedang
+SMA Negeri 11 Samarinda,SMA,Negeri,Sambutan,Sambutan,20,Bangunan Milik Negara,A,Belum Terakreditasi,"Hendri Gunawan, M.Pd.",50,-0.50726288,117.1837029,Sedang
+SMA Negeri 13 Samarinda,SMA,Negeri,Samarinda Utara,Sempaja Utara,29,Bangunan Milik Negara,A,B,"Noor Hamidah, S.Pd.",30,-0.458540547,117.1784235,Baik
+SMA Negeri 15 Samarinda,SMA,Negeri,Sambutan,Makroman,9,Bangunan Milik Negara,B,Belum Terakreditasi,"Suryanto, S.Pd",25,-0.521735,117.231223,Sedang
+SMA Negeri 16 Samarinda,SMA,Negeri,Samarinda Utara,Sempaja Selatan,27,Bangunan Milik Negara,B,Belum Terakreditasi,"Dyah Retno Sulistyani, S.Pd",0,-0.458606,117.17815,Perlu Perhatian
+SMA Negeri 17 Samarinda,SMA,Negeri,Samarinda Seberang,Mangkupalas,17,Bangunan Milik Negara,B,Belum Terakreditasi,Belum diketahui,40,-0.537949,117.146887,Sedang
+SMA Negeri 2 Samarinda,SMA,Negeri,Sungai Pinang,Sungai Pinang Dalam,30,Bangunan Milik Negara,A,Belum Terakreditasi,"Winanto, M. Pd",75,-0.4801973,117.163189,Sedang
+SMA Negeri 3 Samarinda,SMA,Negeri,Samarinda Ulu,Air Putih,32.2,Bangunan Milik Negara,A,C,"Suyudi, M.Pd.",50,-0.4853113,117.12884,Sedang
+SMA Negeri 5 Samarinda,SMA,Negeri,Samarinda Ulu,Air Putih,26,Bangunan Milik Negara,A,Belum Terakreditasi,"Ambar Daruretno, S.Pd.",12,-0.48459023,117.1292475,Sedang
+SMA Negeri 7 Samarinda,SMA,Negeri,Loa Janan Ilir,Simpang Tiga,21,Bangunan Milik Negara,A,Belum Terakreditasi,"Isnawangsih, S. Pd.",10,-0.57641,117.096586,Sedang
+SMA Negeri 8 Samarinda,SMA,Negeri,Sungai Kunjang,Karang Asam Ulu,18,Bangunan Milik Negara,A,Belum Terakreditasi,"Ajeng Lestari Meredekaningsih, S.S.",4,-0.528956967,117.111295,Sedang
+SMA Plus Melati Samarinda,SMA,Swasta,Loa Janan Ilir,Harapan Baru,9,Bangunan Milik Bersama,A,Belum Terakreditasi,"Herman Nurhadi, S.Sos.I",5,-0.553161278,117.1206853,Kurang
+SMK Al-Khairiyah Samarinda,SMK,Swasta,Samarinda Kota,Pasar Pagi,11,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Fahrul Harry Suhanda, S.Pd",15,-0.495647,117.148648,Kurang
+SMK Istiqomah Muhammadiyah 4 Samarinda,SMK,Swasta,Samarinda Ulu,Air Hitam,26,Bangunan Milik Pribadi,B,Belum Terakreditasi,"SAS Noor Glora Bahrianawaty, S.H.",30,-0.4649166,117.1383117,Kurang
+SMK Katolik 2 W.R. Soepratman,SMK,Swasta,Samarinda Kota,Bugis,12,Bangunan Milik Pribadi,B,B,"Tresia Ratnasari Nona, S.Pd.",12,-0.499216,117.142843,Baik
+SMK Muhammadiyah 1 Samarinda,SMK,Swasta,Samarinda Kota,Sungai Pinang Luar,10,Bangunan Milik Pribadi,A,A,Belum diketahui,8,-0.49261,117.15608,Baik
+SMK Muhammadiyah 3 Samarinda,SMK,Swasta,Samarinda Ulu,Sidodadi,13,Bangunan Milik Pribadi,A,Belum Terakreditasi,Belum diketahui,10,-0.4798329,117.1403218,Kurang
+SMK Negeri 12 Samarinda,SMK,Negeri,Sungai Kunjang,Loa Buah,13,Bangunan Milik Negara,B,Belum Terakreditasi,"Ahmad Arwani, M. Ap",0,-0.562960327,117.0775449,Perlu Perhatian
+SMK Negeri 18 Samarinda,SMK,Negeri,Samarinda Utara,Lempake,28,Bangunan Milik Negara,A,Belum Terakreditasi,"Rismawaty Nainggolan, S. Si",20,-0.44247384,117.2035386,Sedang
+SMK Negeri 2 Samarinda,SMK,Negeri,Samarinda Ulu,Air Hitam,32.2,Bangunan Milik Negara,A,B,"Indo Saka Hidayani, M.Pd",20,-0.470571,117.13793,Baik
+SMK Negeri 20 Samarinda,SMK,Negeri,Sambutan,Sungai Kapih,22,Bangunan Milik Negara,B,Belum Terakreditasi,"Dewi Nur Janah, M.Pd",45,-0.532719,117.150498,Sedang
+SMK Negeri 4 Samarinda,SMK,Negeri,Samarinda Kota,Sungai Pinang Luar,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,Rasmi Agustira Komariah,30,-0.4949865,117.1549925,Sedang
+SMK Negeri 5 Samarinda,SMK,Negeri,Samarinda Utara,Sempaja Selatan,32.2,Bangunan Milik Negara,B,Belum Terakreditasi,Farida Sa'diah,50,-0.4611602,117.1509004,Sedang
+SMK Negeri 6 Samarinda,SMK,Negeri,Samarinda Utara,Sempaja Utara,32,Bangunan Milik Negara,A,Belum Terakreditasi,"Hermasuryani, S.Sos",75,-0.43546,117.14342,Sedang
+SMK Negeri Pelayaran Samarinda,SMK,Negeri,Samarinda Utara,Sempaja Utara,8,Bangunan Milik Negara,B,Belum Terakreditasi,Eduardus Bagas Pradana,10,-0.436745157,117.1440344,Sedang
+SMKS PGRI 5 Samarinda,SMK,Swasta,Sambutan,Sambutan,7,Bangunan Milik Pribadi,C,,Uswatun Hasanah,10,-0.5124262,117.1822086,Perlu Perhatian
+SMP 36 Samarinda,SMP,Negeri,Loa Janan Ilir,Rapak Dalam,16,Bangunan Milik Negara,B,Belum Terakreditasi,"M. Syafaruddin Anwar, S.Pd. M.Pd",17,-0.543683086,117.1257043,Sedang
+SMP Advent Samarinda,SMP,Swasta,Samarinda Kota,Sungai Pinang Luar,3,Bangunan Milik Pribadi,C,Belum Terakreditasi,"Yohana Hilewe, S.Pd",6,-0.493538,117.150088,Perlu Perhatian
+SMP Al-Azhar Syifa Budi Samarinda,SMP,Swasta,Samarinda Utara,Sempaja Selatan,21,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Eva Paramitha, S.E",17,-0.462041,117.147135,Kurang
+SMP Al-Jawahir Samarinda,SMP,Swasta,Samarinda Ilir,Pelita,13,Bangunan Milik Pribadi,B,Belum Terakreditasi,Muhammad Ridho Salehuddin S.Pd,10,-0.490935,117.157459,Kurang
+SMP Al-Khairiyah Samarinda,SMP,Swasta,Samarinda Kota,Pasar Pagi,11,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Hj. Nurlaela, SE",5,-0.4959992,117.1490283,Kurang
+SMP Aminah Syukur,SMP,Swasta,Samarinda Kota,Sungai Pinang Luar,17,Bangunan Milik Bersama,A,B,"Hj. Ida Syafitri, S. Ag",10,-0.496095,117.154854,Baik
+SMP Budi Bakti Samarinda,SMP,Swasta,Samarinda Utara,Sempaja TImur,6,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Merline Ayu Rahayu, S.Pd",5,-0.451524,117.16185,Kurang
+SMP Cendana DDI Samarinda,SMP,Swasta,Sungai Kunjang,Karang Anyar,4,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Silva misgiatilfi,S.Pd",15,-0.4928964,117.1224821,Perlu Perhatian
+SMP Esa Cipta Harapan,SMP,Swasta,Samarinda Kota,Karang Mumus,4,Bangunan Milik Pribadi,B,Belum Terakreditasi,Nur Wajarni Larosa,20,-0.502426,117.157263,Perlu Perhatian
+SMP Fastabiqul Khairat,SMP,Swasta,Samarinda Ulu,Gunung Kelua,12,Bangunan Milik Pribadi,A,A,"Muhammad Fiqri Rezani, S.P.",20,-0.471571,117.150313,Baik
+SMP Gotong Royong Samarinda,SMP,Swasta,Samarinda Ilir,Sidomulyo,1,Bangunan Milik Pribadi,B,Belum Terakreditasi,Tidak Ada,5,-0.494763,117.161146,Perlu Perhatian
+SMP Islam Al-Fatah Samarinda,SMP,Swasta,Sungai Pinang,Mugirejo,4,Bangunan Milik Pribadi,B,Belum Terakreditasi,Belum diketahui,0,-0.491746962,117.1876719,Perlu Perhatian
+SMP Islam Al-Hafizh,SMP,Swasta,Samarinda Utara,Sempaja Utara,8,Bangunan Milik Pribadi,C,Belum Terakreditasi,Belum diketahui,0,-0.435788,117.152476,Perlu Perhatian
+SMP Islam Terpadu Cordova,SMP,Swasta,Samarinda Ulu,Air Hitam,15,Bangunan Milik Bersama,A,Belum Terakreditasi,"Riany Rahman, S.Kom",25,-0.4689058,117.1272383,Kurang
+SMP Katolik 1 W.R. Soepratman Samarinda,SMP,Swasta,Samarinda Ulu,Jawa,9,Bangunan Milik Pribadi,A,,Drs. Paulus Untung B. L.,20,-0.491831,117.294344,Kurang
+SMP Katolik Santo Fransiskus Assisi,SMP,Swasta,Sungai Pinang,Temindung Permai,15,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Mince Bilung, S.Pd.Gr.",70,-0.475650856,117.1546696,Kurang
+SMP Kristen Sunodia,SMP,Swasta,Samarinda Kota,Sungai Pinang Luar,10,Bangunan Milik Pribadi,A,Belum Terakreditasi,Jenni Purba,75,-0.493188817,117.1576178,Kurang
+SMP Ma'arif Samarinda,SMP,Swasta,Samarinda Ulu,Teluk Lerong Ilir,7,Bangunan Milik Bersama,C,Belum Terakreditasi,"Novi Kasmiyah, S.Pd",5,-0.49717746,117.1320372,Perlu Perhatian
+SMP Muhammadiyah 2 Samarinda,SMP,Swasta,Sungai Kunjang,Karang Asam Ilir,8,Bangunan Milik Pribadi,B,B,"Dasri, S.Pd",50,-0.5101867,117.1156333,Baik
+SMP Muhammadiyah 3 Samarinda,SMP,Swasta,Samarinda Ulu,Teluk Lerong Ilir,15,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Jumiati,S.Pd",50,-0.4972,117.1343,Kurang
+SMP Muhammadiyah 4 Samarinda,SMP,Swasta,Samarinda Seberang,Sungai Keledang,5,Bangunan Milik Pribadi,B,Belum Terakreditasi,Dewi Herlinda,3,-0.5096938,117.1299903,Perlu Perhatian
+SMP Muhammadiyah 5 Samarinda,SD,Swasta,Samarinda Utara,Sempaja TImur,7,Bangunan Milik Pribadi,A,Belum Terakreditasi,"Citra Yuanita Wibowo, S.Pd",5,-0.445638815,117.1568348,Kurang
+SMP Negeri 1 Samarinda,SMP,Negeri,Samarinda Ulu,Air Hitam,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,"Tanti Rusmayani, S.Pd.",30,-0.467686,117.129358,Sedang
+SMP Negeri 10 Samarinda,SMP,Negeri,Sungai Kunjang,Karang Asam Ulu,31,Bangunan Milik Negara,A,C,"Ida Purwanti, S.Pd",75,-0.521498,117.115101,Sedang
+SMP Negeri 11 Samarinda,SMP,Negeri,Samarinda Utara,Sempaja Selatan,30,Bangunan Milik Negara,B,Belum Terakreditasi,"Jaler Septia Hanaku, S.M",30,-0.4583503,117.157524,Sedang
+SMP Negeri 13 Samarinda,SMP,Negeri,Samarinda Utara,Lempake,26,Bangunan Milik Negara,B,Belum Terakreditasi,"Refika Wisfariah, S.Pd",10,-0.4357906,117.1951308,Sedang
+SMP Negeri 14 Samarinda,SMP,Negeri,Palaran,Rawa Makmur,21,Bangunan Milik Negara,A,Belum Terakreditasi,"Budiarti Ningsih, S.Pd",15,-0.568523046,117.1715397,Sedang
+SMP Negeri 15 Samarinda,SMP,Negeri,Loa Janan Ilir,Simpang Tiga,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,"Sulikah,S.Pd",10,-0.5767051,117.1,Sedang
+SMP Negeri 17 Samarinda,SMP,Negeri,Sambutan,Sungai Kapih,14,Bangunan Milik Negara,A,Belum Terakreditasi,"Rita, S.Pd",10,-0.5321349,117.1779542,Sedang
+SMP Negeri 18 Samarinda,SMP,Negeri,Loa Janan Ilir,Harapan Baru,14,Bangunan Milik Bersama,A,Belum Terakreditasi,"Sujiati, S.Pd",20,-0.545257,117.107943,Kurang
+SMP Negeri 2 Samarinda,SMP,Negeri,Samarinda Kota,Sungai Pinang Luar,32.2,Bangunan Milik Negara,A,C,"Estu Sri Rusmining, S.Pd",30,-0.49484,117.157,Sedang
+SMP Negeri 20 Samarinda,SMP,Negeri,Palaran,Bukuan,21,Bangunan Milik Negara,B,Belum Terakreditasi,Fitriyani. S.Pd,50,-0.583409,117.197403,Sedang
+SMP Negeri 22 Samarinda,SMP,Negeri,Samarinda Ulu,Dadi Mulya,6,Bangunan Milik Negara,A,B,"Ana Dwimaya, M.Pd",15,-0.486316587,117.1478333,Baik
+SMP Negeri 23 Samarinda,SMP,Negeri,Sambutan,Makroman,19,Bangunan Milik Negara,A,Belum Terakreditasi,"Ghazali, S.Pd",10,-0.5367321,117.2414515,Sedang
+SMP Negeri 24 Samarinda,SMP,Negeri,Samarinda Ulu,Bukit Pinang,18,Bangunan Milik Negara,A,Belum Terakreditasi,"Suminah, S.Pd",7,-0.462797,117.117611,Sedang
+SMP Negeri 25 Samarinda,SMP,Negeri,Sungai Kunjang,Loa Bahu,15,Bangunan Milik Negara,B,Belum Terakreditasi,"Sukmawati,S.Pd",16,-0.49445,117.073169,Sedang
+SMP Negeri 27 Samarinda,SMP,Negeri,Samarinda Utara,Sempaja Utara,24,Bangunan Milik Negara,A,Belum Terakreditasi,"Kasmawati,S.Pd",5,-0.439309346,117.2414515,Sedang
+SMP Negeri 28 Samarinda,SMP,Negeri,Sungai Kunjang,Loa Buah,15,Bangunan Milik Negara,B,Belum Terakreditasi,"Shanty Uswatun Hasanah, S.Pd.",10,-0.5791,117.0271,Sedang
+SMP Negeri 3 Samarinda,SMP,Negeri,Samarinda Seberang,Baqa,27,Bangunan Milik Negara,A,Belum Terakreditasi,"Esthy Hidayati, S.Pd",30,-0.5104,117.140727,Sedang
+SMP Negeri 30 Samarinda,SMP,Negeri,Samarinda Utara,Budaya Pampang,4,Bangunan Milik Negara,B,Belum Terakreditasi,"Eda Rosana, S.Pd.",0,-0.378987199,117.2286299,Perlu Perhatian
+SMP Negeri 31 Samarinda,SMP,Negeri,Palaran,Simpang Pasir,22,Bangunan Milik Negara,A,Belum Terakreditasi,"Serpin, S.Pd",75,-0.574085988,117.1402171,Sedang
+SMP Negeri 32 Samarinda,SMP,Negeri,Sambutan,Pulau Atas,10,Bangunan Milik Negara,B,Belum Terakreditasi,"Endah Sri Hartanti, S.Pd",15,-0.558466514,117.2201425,Sedang
+SMP Negeri 34 Samarinda,SMP,Negeri,Samarinda Kota,Sungai Pinang Luar,21,Bangunan Milik Negara,A,Belum Terakreditasi,"Sutini, S.Pd",68,-0.498463,117.156837,Sedang
+SMP Negeri 35 Samarinda,SMP,Negeri,Samarinda Kota,Bugis,12,Bangunan Milik Negara,A,Belum Terakreditasi,"Rahmawati, S.Pd",10,-0.498498,117.145558,Sedang
+SMP Negeri 39 Bukit Pinang,SMP,Negeri,Samarinda Ulu,Bukit Pinang,10,Bangunan Milik Negara,B,Belum Terakreditasi,Kusdinarsyah,5,-0.447045028,117.1001761,Perlu Perhatian
+SMP Negeri 4 Samarinda,SMP,Negeri,Samarinda Ulu,Air Putih,32,Bangunan Milik Negara,A,C,Wasis Sirutama,32,-0.49152,117.1488768,Sedang
+SMP Negeri 40 Samarinda,SMP,Negeri,Sungai Kunjang,Teluk Lerong Ulu,11,Bangunan Milik Negara,A,Belum Terakreditasi,"Muliansyah, S.Sos",25,-0.499094,117.123391,Sedang
+SMP Negeri 41 Samarinda,SMP,Negeri,Sambutan,Sambutan,7,Bangunan Milik Negara,B,Belum Terakreditasi,"Yusliana,S.Pd",5,-0.50932112,117.2102791,Perlu Perhatian
+SMP Negeri 42 Samarinda,SMP,Negeri,Samarinda Utara,Sempaja Utara,12,Bangunan Milik Negara,C,Belum Terakreditasi,"Yayuk Enjelina, SE. S.Pd",32,-0.341359955,117.1802753,Sedang
+SMP Negeri 43 Samarinda,SMP,Negeri,Loa Janan Ilir,Harapan Baru,3,Bangunan Milik Negara,B,Belum Terakreditasi,Susi,5,-0.550502287,117.106515,Perlu Perhatian
+SMP Negeri 45 Samarinda,SMP,Negeri,Samarinda Kota,Sungai Pinang Luar,4,Bangunan Milik Negara,C,Belum Terakreditasi,"Yuliana Sarira, S.Pd",20,-0.49603,117.15719,Perlu Perhatian
+SMP Negeri 46 Samarinda,SMP,Negeri,Samarinda Seberang,Baqa,6,Bangunan Milik Negara,C,Belum Terakreditasi,"Ari Susilowaty, S.Ag",5,-0.523445,117.126465,Perlu Perhatian
+SMP Negeri 47 Samarinda,SMP,Negeri,Samarinda Utara,Sempaja Utara,9,Bangunan Milik Negara,B,Belum Terakreditasi,"Setyo Purwaningsih, S.Pd",0,-0.39666,117.1716,Perlu Perhatian
+SMP Negeri 48 Samarinda,SMP,Negeri,Sungai Pinang,Sungai Pinang Dalam,14,Bangunan Milik Negara,C,C,Belum diketahui,15,-0.482207,117.170847,Sedang
+SMP Negeri 5 Samarinda,SMP,Negeri,Samarinda Ulu,Air Putih,11,Bangunan Milik Negara,A,B,"Suyanah, M.Pd",10,-0.484206,117.129144,Baik
+SMP Negeri 6 Samarinda,SMP,Negeri,Samarinda Ilir,Sidomulyo,28,Bangunan Milik Negara,A,B,Asih Sri Wandani. S.Pd,45,-0.491054801,117.1616793,Baik
+SMP Negeri 7 Samarinda,SMP,Negeri,Samarinda Ulu,Air Hitam,29,Bangunan Milik Negara,A,Belum Terakreditasi,"Ida Norsanti, S. Pd",30,-0.4725,117.13108,Sedang
+SMP Negeri 8 Samarinda,SMP,Negeri,Loa Janan Ilir,Rapak Dalam,32.2,Bangunan Milik Negara,A,Belum Terakreditasi,"Drs. Sugiyatno, M.Pd",22,-0.521519,117.1463,Sedang
+SMP Negeri 9 Samarinda,SMP,Negeri,Sambutan,Sambutan,32.2,Bangunan Milik Negara,A,A,"Nina Herwinda, M.Ps",18,-0.5104904,117.1655413,Baik
+SMP PGRI 7 Samarinda Seberang,SMP,Swasta,Samarinda Seberang,Tenun,15,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Hasriana Dewi, S.Pd",10,-0.513919,117.1449103,Kurang
+TBM Fajar Pustaka,Khusus,Pojok Baca,Sambutan,Makroman,1,Bangunan Milik Bersama,Belum Terakreditasi,Belum Terakreditasi,Nur wati,5,-0.515223,117.2379533,Perlu Perhatian
+TBM Iqro Lempake,Khusus,Pojok Baca,Samarinda Utara,Lempake,2,Bangunan Milik Pribadi,A,Belum Terakreditasi,Rachmawati,70,-0.418805181,117.1979193,Perlu Perhatian
+TBM Kedondong,Khusus,Pojok Baca,Samarinda Ulu,Gunung Kelua,15,Bangunan Milik Pribadi,A,Belum Terakreditasi,Timmy Emelia,20,-0.46929,117.14439,Kurang
+Universitas Widya Gama Mahakam Samarinda,Perguruan Tinggi,Swasta,Samarinda Utara,Sempaja Utara,1,Bangunan Milik Pribadi,B,Belum Terakreditasi,"Wahyuni Safitri, M. Hum",70,-0.461749,117.14908,Perlu Perhatian
+Yayasan Pendidikan Kristen Sunodia Samarinda,SMP,Swasta,Samarinda Kota,Sungai Pinang Luar,1,Bangunan Milik Pribadi,A,Belum Terakreditasi,Jenni Purba A.Md,45,-0.493827423,117.143546,Perlu Perhatian
